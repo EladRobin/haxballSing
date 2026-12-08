@@ -421,21 +421,19 @@
         // =========================================================================
         // 1. FIREBASE INITIALIZATION & AUTHENTICATION (GITHUB / RENDER READY)
         // =========================================================================
-        // For GitHub / Render deployment:
-        // Replace the values below with your own Firebase Web App config (from Firebase Console),
-        // OR define window.FIREBASE_CONFIG in a separate firebase-config.js file.
         const STANDALONE_FIREBASE_CONFIG = {
-            apiKey: "",
-            authDomain: "",
-            projectId: "",
-            storageBucket: "",
-            messagingSenderId: "",
-            appId: ""
+            apiKey: "AIzaSyCb1ehkxB9Rx2mVJypPxCMcsPpRpLNxrVs",
+            authDomain: "haxballsing.firebaseapp.com",
+            projectId: "haxballsing",
+            storageBucket: "haxballsing.firebasestorage.app",
+            messagingSenderId: "762186144522",
+            appId: "1:762186144522:web:ce8b6f35bceb0bbb6638f3",
+            measurementId: "G-C4Y8GWJJ5K"
         };
 
         const appId = typeof __app_id !== 'undefined'
             ? __app_id
-            : (STANDALONE_FIREBASE_CONFIG.projectId || 'haxball-online-prod');
+            : (STANDALONE_FIREBASE_CONFIG.projectId || 'haxballsing');
 
         let db = null;
         let auth = null;
